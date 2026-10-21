@@ -1,0 +1,10 @@
+state/
+*.jsonl
+*.log
+*.flag
+tier4/.venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env

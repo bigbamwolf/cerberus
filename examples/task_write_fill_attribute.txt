@@ -1,0 +1,16 @@
+GOAL: On example-shop.test, every product in the Drafts tab is missing one required attribute, "Material". Fill it and save each draft. Do NOT publish.
+
+Run with:  cerberus t2w --domain example-shop.test --task-file examples/task_write_fill_attribute.txt
+
+PER PRODUCT LOOP:
+1. Go to https://example-shop.test/admin/products?tab=drafts and let it fully load.
+2. Click "Edit" on the first draft whose Material field is empty.
+3. In the Attributes section set Material = Cotton. It is a dropdown: click to open it, then click the option.
+4. Click "Save draft". Wait for the saved confirmation before moving on.
+5. Return to the Drafts tab and repeat with the next draft.
+
+HARD LIMITS: do NOT touch title, price, stock, images, or any other attribute. Do NOT click Publish. Work one product at a time, never a bulk tool.
+
+Stop when no draft has an empty Material field, or when you genuinely cannot continue.
+
+REPORT: how many drafts you saved this run, and how many still have an empty Material field.

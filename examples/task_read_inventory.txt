@@ -1,0 +1,11 @@
+GOAL: Read the product list in the admin dashboard of example-shop.test and report it as data. READ ONLY.
+
+STEPS:
+1. Open a NEW tab to https://example-shop.test/admin/products and let the page fully load.
+2. If the page asks you to log in, STOP and report "NEEDS_LOGIN". Do not enter credentials.
+3. For every product row on the first page, record: product name, SKU, listed price, stock count, status.
+4. If there is a next page control, follow it until the last page, recording the same fields.
+
+DO NOT click Save, Edit, Delete, Publish, or any bulk action. Do NOT change any filter that persists to the account.
+
+REPORT: one line per product as `name | sku | price | stock | status`, then a final line `TOTAL: <n> products`.
